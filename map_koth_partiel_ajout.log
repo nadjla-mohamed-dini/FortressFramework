@@ -1,0 +1,900 @@
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...10**** leaked ****
+Entity filter_activator_tfteam (-784.00 -416.00 -14800.00) leaked!
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 167 texinfos to 126
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+LoadPortals: couldn't read c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...10**** leaked ****
+Entity filter_activator_tfteam (-784.00 -416.00 -14800.00) leaked!
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 167 texinfos to 126
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+LoadPortals: couldn't read c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...10**** leaked ****
+Entity filter_activator_tfteam (-736.00 -648.00 -14864.00) leaked!
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 169 texinfos to 128
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+LoadPortals: couldn't read c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...10**** leaked ****
+Entity filter_activator_tfteam (-400.00 -416.00 -14848.00) leaked!
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 169 texinfos to 128
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+LoadPortals: couldn't read c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...10**** leaked ****
+Entity filter_activator_tfteam (-400.00 -416.00 -14848.00) leaked!
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 169 texinfos to 128
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+LoadPortals: couldn't read c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...10**** leaked ****
+Entity filter_activator_tfteam (-464.00 -416.00 -14832.00) leaked!
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 169 texinfos to 128
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+LoadPortals: couldn't read c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24374 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 169 texinfos to 128
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+ 192 portalclusters
+ 571 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 123 visible clusters (0.53%)
+Total clusters visible: 23167
+Average clusters visible: 120
+Building PAS...
+Average clusters audible: 192
+visdatasize:10821  compressed from 9216
+writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+854 faces
+744511 square feet [107209696.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+854 patches before subdivision
+36048 patches after subdivision
+2 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 1311357, max 351
+transfer lists:  10.0 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(168130, 166619, 130802)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #2 added RGB(20100, 14542, 9575)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #3 added RGB(3180, 1711, 889)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #4 added RGB(516, 205, 87)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #5 added RGB(91, 27, 9)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #6 added RGB(16, 3, 1)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #7 added RGB(3, 0, 0)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #8 added RGB(1, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0107 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  18/1024          864/49152    ( 1.8%) 
+brushes                 56/32768         672/393216   ( 0.2%) 
+brushsides             363/655360       2904/5242880  ( 0.1%) 
+planes                 380/65536        7600/1310720  ( 0.6%) 
+vertexes              1187/65536       14244/786432   ( 1.8%) 
+nodes                  514/65536       16448/2097152  ( 0.8%) 
+texinfos               128/32768        9216/2359296  ( 0.4%) 
+texdata                 11/2048          352/65536    ( 0.5%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  854/65536       47824/3670016  ( 1.3%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              261/65536       14616/3670016  ( 0.4%) 
+leaves                 533/65536       17056/2097152  ( 0.8%) 
+leaffaces              977/65536        1954/131072   ( 1.5%) 
+leafbrushes            227/65536         454/131072   ( 0.3%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             4910/512000      19640/2048000  ( 1.0%) 
+edges                 2531/256000      10124/1024000  ( 1.0%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             63/32768         630/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           819/65536        1638/131072   ( 1.2%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1101672/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       10821/16777216 ( 0.1%) 
+entdata               [variable]       13476/393216   ( 3.4%) 
+LDR ambient table      533/65536        2132/262144   ( 0.8%) 
+HDR ambient table      533/65536        2132/262144   ( 0.8%) 
+LDR leaf ambient      2762/65536       77336/1835008  ( 4.2%) 
+HDR leaf ambient       533/65536       14924/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/4100     ( 0.0%) 
+pakfile               [variable]          54/0        ( 0.0%) 
+physics               [variable]       24374/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2158
+Writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+4 seconds elapsed
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (24830 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 172 texinfos to 131
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+ 196 portalclusters
+ 576 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 122 visible clusters (0.49%)
+Total clusters visible: 24934
+Average clusters visible: 127
+Building PAS...
+Average clusters audible: 195
+visdatasize:11472  compressed from 12544
+writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+861 faces
+757808 square feet [109124456.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+861 patches before subdivision
+36331 patches after subdivision
+2 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 1348890, max 349
+transfer lists:  10.3 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(163230, 162903, 129974)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #2 added RGB(20070, 14876, 10222)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #3 added RGB(3164, 1766, 988)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #4 added RGB(515, 218, 104)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #5 added RGB(90, 29, 12)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #6 added RGB(16, 4, 1)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #7 added RGB(3, 1, 0)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #8 added RGB(1, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0119 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  18/1024          864/49152    ( 1.8%) 
+brushes                 57/32768         684/393216   ( 0.2%) 
+brushsides             373/655360       2984/5242880  ( 0.1%) 
+planes                 396/65536        7920/1310720  ( 0.6%) 
+vertexes              1206/65536       14472/786432   ( 1.8%) 
+nodes                  515/65536       16480/2097152  ( 0.8%) 
+texinfos               131/32768        9432/2359296  ( 0.4%) 
+texdata                 11/2048          352/65536    ( 0.5%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  861/65536       48216/3670016  ( 1.3%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              263/65536       14728/3670016  ( 0.4%) 
+leaves                 534/65536       17088/2097152  ( 0.8%) 
+leaffaces             1006/65536        2012/131072   ( 1.5%) 
+leafbrushes            224/65536         448/131072   ( 0.3%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             4948/512000      19792/2048000  ( 1.0%) 
+edges                 2554/256000      10216/1024000  ( 1.0%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             51/32768         510/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           663/65536        1326/131072   ( 1.0%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1136048/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11472/16777216 ( 0.1%) 
+entdata               [variable]       13476/393216   ( 3.4%) 
+LDR ambient table      534/65536        2136/262144   ( 0.8%) 
+HDR ambient table      534/65536        2136/262144   ( 0.8%) 
+LDR leaf ambient      2756/65536       77168/1835008  ( 4.2%) 
+HDR leaf ambient       534/65536       14952/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/4100     ( 0.0%) 
+pakfile               [variable]          54/0        ( 0.0%) 
+physics               [variable]       24830/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2174
+Writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+4 seconds elapsed
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (25254 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 175 texinfos to 134
+Reduced 11 texdatas to 11 (264 bytes to 264)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+ 205 portalclusters
+ 580 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 118 visible clusters (0.45%)
+Total clusters visible: 26069
+Average clusters visible: 127
+Building PAS...
+Average clusters audible: 204
+visdatasize:12381  compressed from 13120
+writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+881 faces
+759126 square feet [109314200.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+881 patches before subdivision
+36269 patches after subdivision
+2 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 1341880, max 348
+transfer lists:  10.2 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(159622, 158708, 126943)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #2 added RGB(19556, 14589, 10058)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #3 added RGB(3034, 1723, 972)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #4 added RGB(488, 212, 103)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #5 added RGB(84, 28, 12)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #6 added RGB(15, 4, 1)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #7 added RGB(3, 1, 0)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #8 added RGB(0, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0253 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  18/1024          864/49152    ( 1.8%) 
+brushes                 58/32768         696/393216   ( 0.2%) 
+brushsides             388/655360       3104/5242880  ( 0.1%) 
+planes                 422/65536        8440/1310720  ( 0.6%) 
+vertexes              1232/65536       14784/786432   ( 1.9%) 
+nodes                  528/65536       16896/2097152  ( 0.8%) 
+texinfos               134/32768        9648/2359296  ( 0.4%) 
+texdata                 11/2048          352/65536    ( 0.5%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  881/65536       49336/3670016  ( 1.3%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              268/65536       15008/3670016  ( 0.4%) 
+leaves                 547/65536       17504/2097152  ( 0.8%) 
+leaffaces             1036/65536        2072/131072   ( 1.6%) 
+leafbrushes            229/65536         458/131072   ( 0.3%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             5054/512000      20216/2048000  ( 1.0%) 
+edges                 2609/256000      10436/1024000  ( 1.0%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             53/32768         530/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           693/65536        1386/131072   ( 1.1%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1145700/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       12381/16777216 ( 0.1%) 
+entdata               [variable]       13476/393216   ( 3.4%) 
+LDR ambient table      547/65536        2188/262144   ( 0.8%) 
+HDR ambient table      547/65536        2188/262144   ( 0.8%) 
+LDR leaf ambient      2833/65536       79324/1835008  ( 4.3%) 
+HDR leaf ambient       547/65536       15316/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/4090     ( 0.0%) 
+pakfile               [variable]          54/0        ( 0.0%) 
+physics               [variable]       25254/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2220
+Writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+4 seconds elapsed
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (25270 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 172 texinfos to 131
+Reduced 12 texdatas to 12 (290 bytes to 290)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+ 201 portalclusters
+ 564 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 133 visible clusters (0.60%)
+Total clusters visible: 22056
+Average clusters visible: 109
+Building PAS...
+Average clusters audible: 197
+visdatasize:11998  compressed from 12864
+writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+959 faces
+812344 square feet [116977592.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+959 patches before subdivision
+39969 patches after subdivision
+4 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 1627799, max 345
+transfer lists:  12.4 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(169009, 166754, 133262)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #2 added RGB(22558, 16194, 10953)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #3 added RGB(3775, 1998, 1102)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #4 added RGB(670, 257, 120)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #5 added RGB(126, 35, 14)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #6 added RGB(24, 5, 2)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #7 added RGB(5, 1, 0)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #8 added RGB(1, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0129 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  18/1024          864/49152    ( 1.8%) 
+brushes                 58/32768         696/393216   ( 0.2%) 
+brushsides             388/655360       3104/5242880  ( 0.1%) 
+planes                 420/65536        8400/1310720  ( 0.6%) 
+vertexes              1320/65536       15840/786432   ( 2.0%) 
+nodes                  524/65536       16768/2097152  ( 0.8%) 
+texinfos               131/32768        9432/2359296  ( 0.4%) 
+texdata                 12/2048          384/65536    ( 0.6%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  959/65536       53704/3670016  ( 1.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              266/65536       14896/3670016  ( 0.4%) 
+leaves                 543/65536       17376/2097152  ( 0.8%) 
+leaffaces             1111/65536        2222/131072   ( 1.7%) 
+leafbrushes            229/65536         458/131072   ( 0.3%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             5378/512000      21512/2048000  ( 1.1%) 
+edges                 2777/256000      11108/1024000  ( 1.1%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             53/32768         530/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           684/65536        1368/131072   ( 1.0%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1375176/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11998/16777216 ( 0.1%) 
+entdata               [variable]       14068/393216   ( 3.6%) 
+LDR ambient table      543/65536        2172/262144   ( 0.8%) 
+HDR ambient table      543/65536        2172/262144   ( 0.8%) 
+LDR leaf ambient      2819/65536       78932/1835008  ( 4.3%) 
+HDR leaf ambient       543/65536       15204/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/4914     ( 0.0%) 
+pakfile               [variable]          54/0        ( 0.0%) 
+physics               [variable]       25270/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2396
+Writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+4 seconds elapsed
+
+
+
+Using shader api: shaderapiempty.dll
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\materials
+Loading C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.vmf
+ConVarRef mat_reduceparticles doesn't point to an existing ConVar
+fixing up env_cubemap materials on brush sides...
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt...Building visibility clusters...
+done (0)
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+*** Error: Skybox vtf files for skybox/sky_alpinestorm_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_alpinestorm_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (26066 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 178 texinfos to 137
+Reduced 14 texdatas to 14 (330 bytes to 330)
+Writing C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+1 second elapsed
+
+
+
+8 threads
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+reading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.prt
+ 208 portalclusters
+ 594 numportals
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10Optimized: 140 visible clusters (0.57%)
+Total clusters visible: 24578
+Average clusters visible: 118
+Building PAS...
+Average clusters audible: 204
+visdatasize:12398  compressed from 13312
+writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[56 texlights parsed from 'lights.rad']
+
+Loading c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+978 faces
+813144 square feet [117092792.00 square inches]
+0 Displacements
+0 Square Feet [0.00 Square Inches]
+978 patches before subdivision
+40182 patches after subdivision
+4 direct lights
+0...1...2...3...4...5...6...7...8...9...100...1...2...3...4...5...6...7...8...9...10transfers 1706436, max 345
+transfer lists:  13.0 megs
+0...1...2...3...4...5...6...7...8...9...10	Bounce #1 added RGB(175381, 172941, 138138)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #2 added RGB(24111, 17134, 11524)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #3 added RGB(4150, 2152, 1170)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #4 added RGB(758, 281, 128)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #5 added RGB(147, 39, 15)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #6 added RGB(29, 5, 2)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #7 added RGB(6, 1, 0)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #8 added RGB(1, 0, 0)
+0...1...2...3...4...5...6...7...8...9...10	Bounce #9 added RGB(0, 0, 0)
+Build Patch/Sample Hash Table(s).....Done<0.0164 sec>
+0...1...2...3...4...5...6...7...8...9...10FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+0...1...2...3...4...5...6...7...8...9...10Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  18/1024          864/49152    ( 1.8%) 
+brushes                 60/32768         720/393216   ( 0.2%) 
+brushsides             400/655360       3200/5242880  ( 0.1%) 
+planes                 434/65536        8680/1310720  ( 0.7%) 
+vertexes              1356/65536       16272/786432   ( 2.1%) 
+nodes                  536/65536       17152/2097152  ( 0.8%) 
+texinfos               137/32768        9864/2359296  ( 0.4%) 
+texdata                 14/2048          448/65536    ( 0.7%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  978/65536       54768/3670016  ( 1.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              275/65536       15400/3670016  ( 0.4%) 
+leaves                 555/65536       17760/2097152  ( 0.8%) 
+leaffaces             1135/65536        2270/131072   ( 1.7%) 
+leafbrushes            234/65536         468/131072   ( 0.4%) 
+areas                    2/256            16/2048     ( 0.8%) 
+surfedges             5524/512000      22096/2048000  ( 1.1%) 
+edges                 2855/256000      11420/1024000  ( 1.1%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             61/32768         610/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           801/65536        1602/131072   ( 1.2%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1395528/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       12398/16777216 ( 0.1%) 
+entdata               [variable]       17444/393216   ( 4.4%) 
+LDR ambient table      555/65536        2220/262144   ( 0.8%) 
+HDR ambient table      555/65536        2220/262144   ( 0.8%) 
+LDR leaf ambient      2913/65536       81564/1835008  ( 4.4%) 
+HDR leaf ambient       555/65536       15540/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]           1/12       ( 8.3%) 
+static props          [variable]           1/4910     ( 0.0%) 
+pakfile               [variable]          54/0        ( 0.0%) 
+physics               [variable]       26066/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2468
+Writing c:\program files (x86)\steam\steamapps\common\team fortress 2\tf\maps\mapsrc\map_koth_partiel_ajout.bsp
+ZIP Output overshot buffer estimate: Estimated 0, actual 54
+4 seconds elapsed
